@@ -1,0 +1,213 @@
+.container{
+    max-width: 1280px;
+}
+
+body{
+     font-family: "Roboto Condensed", sans-serif;
+}
+/*===== Nav bar start ======*/
+header .navbar{
+    background-color: #0D0D0D;
+     
+}
+header .navlink{
+    color: aliceblue;
+
+} 
+header .navbar .nav-link{
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 400;
+    
+}
+header .navbar .navbar-nav{
+    gap: 48px;
+}
+header .navbar .navbar-brand{
+    margin-right: 128px;
+}
+header .navbar .navbar-btn{
+   border: none;
+   background-color: #FFD2A4;
+   border-radius: 12px;
+   font-size: 16px;
+   font-weight: 400;
+   color: #1C1D28;
+   line-height: 16px;
+   padding: 20px 48px;
+
+}
+
+/*===== Nav bar end ======*/
+/*===== banner start ======*/
+#banner {
+    background-image: url("./images/Image.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 128px 0;
+    color: #FFFFFF;
+}
+#banner  h5{
+    color: #FFFFFF;
+    font-size: 16px;
+    font-size: 700;
+    text-transform: uppercase;
+
+}
+#banner  h1{
+    color: #FFFFFF;
+    font-size: 64px;
+    font-size: 700;
+    text-transform: uppercase;
+    letter-spacing: -1%;
+    max-width: 592px;
+    margin-top: 16px;
+    line-height: 82px;
+
+}
+#banner  button{
+    border: none;
+   background-color: #FFD2A4;
+   border-radius: 12px;
+   font-size: 16px;
+   font-weight: 400;
+   color: #1C1D28;
+   line-height: 16px;
+   padding: 20px 48px;
+   margin-top: 32px;
+}
+#banner  p{
+    color: #FFFFFF;
+    font-size: 16px;
+    font-size: 400;
+    margin-left: 30px;
+   margin-top: 64px;
+    max-width: 308px;
+    position: relative;
+    line-height: 24px;
+}
+#banner  p::before{
+content:"" ;
+width: 18px;
+height: 2px;
+position: absolute;
+background-color: #FFD2A4;
+top: 12px;
+left: o;
+margin-left: -30px;
+/*===== banner end ======*/
+}
+.title {
+    text-align: center;
+}
+.title h6{
+    font-size: 16px;
+    font-weight: 400;
+    color: #161722;
+    text-transform: uppercase;
+    
+}
+.title h2{
+    font-size: 48px;
+    font-weight: 700;
+    color: #161722;
+    text-transform: uppercase;
+    line-height: 64px;
+    color: #161722;
+    letter-spacing: -1%;
+    margin-top: 16px;
+}
+/*===== relevant end ======*/
+#relevant{
+    margin-top: 128px;
+}
+#relevant .item{
+width: 100%;
+background-color: #FFF5EB;
+padding: 80px;
+position: relative;
+
+}
+#relevant .item ::after{
+width: 100%;
+position: absolute;
+height: 16px;
+content: "";
+bottom: 0;
+left: 0;
+background-color: #FFD2A4;
+}
+#relevant .item .icon{
+width: 48px;
+height: 48px;
+background-color: #FFD2A4;
+border-radius: 50%;
+text-align: center;
+line-height: 48px;
+}
+#relevant .item h3{
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 44px;
+    letter-spacing: -1%;
+    color: #161722;
+    margin-top: 24px;
+}
+#relevant .item p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: -1%;
+    color: #161722;
+    margin-top: 8px;
+    max-width: 251px;
+}
+
+/*===== relevant  end ======*/
+/*===== compassion start  ======*/
+#compassion{
+    margin-top: 128px;
+}
+#compassion p{
+font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    max-width: 846px;
+    color: #161722;
+    margin: 0 auto;
+    margin-top: 32px;
+    
+   
+}
+#compassion button{
+    border: none;
+   background-color: #FFD2A4;
+   border-radius: 12px;
+   font-size: 16px;
+   font-weight: 400;
+   color: #1C1D28;
+   line-height: 16px;
+   padding: 20px 48px;
+   margin-top: 32px;
+}
+#compassion button:hover{
+background-color: aliceblue;
+color: #0D0D0D;
+}
+#compassion .row img{
+    width: 100%;
+}
+#compassion .row img{
+    width: 293px;
+}
+#compassion .row .item{
+    text-align: center;
+}
+#compassion .row .centerimg{
+    margin-top: 64px;
+    width: 390px;
+}
+
+/*===== compassion  end ======*/
+
